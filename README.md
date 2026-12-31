@@ -5,14 +5,16 @@ key, then pick any model the key may use.
 
 ## Install
 
+On npm soon. Until then:
+
 ```bash
-pi install npm:@openorangeai/pi-provider
+pi install git:github.com/OpenOrangeAI/pi-provider
 ```
 
 To try it for one session without installing it:
 
 ```bash
-pi -e npm:@openorangeai/pi-provider
+pi -e git:github.com/OpenOrangeAI/pi-provider
 ```
 
 ## Sign in
@@ -56,7 +58,7 @@ If you installed `git:github.com/2bb-dev/pi-openorange-provider`, replace it. Yo
 
 ```bash
 pi remove git:github.com/2bb-dev/pi-openorange-provider
-pi install npm:@openorangeai/pi-provider
+pi install git:github.com/OpenOrangeAI/pi-provider
 ```
 
 ## Development
